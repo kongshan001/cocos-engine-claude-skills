@@ -1,0 +1,77 @@
+{
+  "projectName": "cocos-creator-engine",
+  "version": "1.0.0",
+  "language": "typescript",
+  "skills": [
+    "animation",
+    "core",
+    "physics",
+    "physics-2d",
+    "gfx",
+    "rendering",
+    "2d",
+    "3d"
+  ],
+  "agents": [
+    "animation-expert",
+    "core-expert",
+    "physics-expert",
+    "physics-2d-expert",
+    "gfx-expert",
+    "rendering-expert",
+    "2d-expert",
+    "3d-expert"
+  ],
+  "defaultAgent": "core-expert",
+  "teamConfig": "team.yaml",
+  "codeStyle": {
+    "classes": "PascalCase",
+    "functions": "camelCase",
+    "constants": "UPPER_CASE"
+  },
+  "architecture": "component-based",
+  "modules": {
+    "animation": {
+      "path": "cocos/animation",
+      "expert": "animation-expert"
+    },
+    "core": {
+      "path": "cocos/core",
+      "expert": "core-expert"
+    },
+    "physics": {
+      "path": "cocos/physics",
+      "expert": "physics-expert"
+    },
+    "physics-2d": {
+      "path": "cocos/physics-2d",
+      "expert": "physics-2d-expert"
+    },
+    "gfx": {
+      "path": "cocos/gfx",
+      "expert": "gfx-expert"
+    },
+    "rendering": {
+      "path": "cocos/rendering",
+      "expert": "rendering-expert"
+    },
+    "2d": {
+      "path": "cocos/2d",
+      "expert": "2d-expert"
+    },
+    "3d": {
+      "path": "cocos/3d",
+      "expert": "3d-expert"
+    }
+  },
+  "commands": {
+    "build": "npm run build",
+    "test": "npm run test",
+    "lint": "npm run lint"
+  },
+  "generated": {
+    "date": "2026-03-28",
+    "tool": "Project Skill Generator v1.0",
+    "repository": "https://github.com/kongshan001/project-skill-generator"
+  }
+}
